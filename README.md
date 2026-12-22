@@ -53,31 +53,31 @@ The application provides three main operations: Save, Update, and Reset.
 
 | Field | Value |
 |---|---|
-| Project ID | PRJ101 |
+| Project ID | P101 |
 | Project Name | Library Management System |
 | Assigned To | Rahul Sharma |
 | Assignment Date | 2026-12-22 |
-| Deadline | 2027-01-20 |
+| Deadline | 2027-01-10 |
 
 ### Sample Input 2
 
 | Field | Value |
 |---|---|
-| Project ID | PRJ102 |
+| Project ID | P102 |
 | Project Name | Online Food Ordering System |
 | Assigned To | Priya Verma |
 | Assignment Date | 2026-12-23 |
-| Deadline | 2027-02-15 |
+| Deadline | 2027-02-14 |
 
 ### Sample Input 3
 
 | Field | Value |
 |---|---|
-| Project ID | PRJ103 |
+| Project ID | P103 |
 | Project Name | Student Attendance System |
-| Assigned To | Aman Gupta |
+| Assigned To | Aakash Gupta |
 | Assignment Date | 2026-12-24 |
-| Deadline | 2027-01-30 |
+| Deadline | 2027-01-18 |
 
 ### Steps to Use
 
