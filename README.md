@@ -49,12 +49,44 @@ The application provides three main operations: Save, Update, and Reset.
 
 ## Examples of Use
 
+### Sample Input 1
+
+| Field | Value |
+|---|---|
+| Project ID | PRJ101 |
+| Project Name | Library Management System |
+| Assigned To | Rahul Sharma |
+| Assignment Date | 2026-12-22 |
+| Deadline | 2027-01-20 |
+
+### Sample Input 2
+
+| Field | Value |
+|---|---|
+| Project ID | PRJ102 |
+| Project Name | Online Food Ordering System |
+| Assigned To | Priya Verma |
+| Assignment Date | 2026-12-23 |
+| Deadline | 2027-02-15 |
+
+### Sample Input 3
+
+| Field | Value |
+|---|---|
+| Project ID | PRJ103 |
+| Project Name | Student Attendance System |
+| Assigned To | Aman Gupta |
+| Assignment Date | 2026-12-24 |
+| Deadline | 2027-01-30 |
+
+### Steps to Use
+
 1. Enter a new Project ID.
-2. Fill in the project details.
+2. Fill in all the required project details.
 3. Click **Save** to store the project.
 4. Enter an existing Project ID to retrieve its details.
 5. Modify the required information and click **Update**.
-6. Click **Reset** to clear the form.
+6. Click **Reset** to clear the form and return to its initial state.
 
 ## Project Status
 
