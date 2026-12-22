@@ -1,5 +1,5 @@
 
-var connToken = "90933332|-31949154332373979|90902589";
+var connToken = "YOUR_JPDB_CONNECTION_TOKEN";
 
 var jpdbBaseURL = "https://api.login2explore.com:5577";
 var jpdbIRL = "/api/irl";
